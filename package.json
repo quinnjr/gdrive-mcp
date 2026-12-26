@@ -13,7 +13,7 @@
     "auth:setup": "tsx scripts/auth-setup.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "express": "^5.2.1",
     "google-auth-library": "^11.0.2",
     "googleapis": "^180.0.0",
